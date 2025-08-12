@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flowers for Someone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Flowers for Someone</h1>
+    <p>Kirimkan bunga virtual untuk orang tersayang</p>
+  </header>
+
+  <main>
+    <section class="flowers">
+      <h2>Pilih Bunga</h2>
+      <div class="flower-list">
+        <div class="flower-card" data-name="Mawar Merah">
+          <img src="images/mawar-merah.png" alt="Mawar Merah" />
+          <button>Pilih</button>
+        </div>
+        <div class="flower-card" data-name="Tulip Kuning">
+          <img src="images/tulip-kuning.png" alt="Tulip Kuning" />
+          <button>Pilih</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="message">
+      <h2>Tulis Pesanmu</h2>
+      <textarea id="message-input" placeholder="Tulis pesan untuk orang tersayang..."></textarea>
+      <button id="send-btn">Kirim</button>
+    </section>
+
+    <section class="result" style="display:none;">
+      <h2>Pesanmu</h2>
+      <p id="result-text"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
